@@ -1,0 +1,22 @@
+@echo off
+setlocal
+
+REM انسخ هذا الملف إلى webdeploy-web.bat وعدّل القيم من لوحة MonsterASP
+
+set SOURCE_PATH=D:\projects\asmp\publish\monsterasp\web
+set DEST_SITE=siteYYYY
+set DEST_URL=https://siteYYYY.siteasp.net:8172/msdeploy.axd?site=siteYYYY
+set USERNAME=siteYYYY
+set PASSWORD=YOUR_WEBDEPLOY_PASSWORD
+
+"C:\Program Files (x86)\IIS\Microsoft Web Deploy V3\msdeploy.exe" ^
+  -verb:sync ^
+  -source:contentPath="%SOURCE_PATH%" ^
+  -dest:contentPath="%DEST_SITE%",computerName="%DEST_URL%",userName="%USERNAME%",password="%PASSWORD%",authtype="Basic",includeAcls="False" ^
+  -allowUntrusted ^
+  -disableLink:AppPoolExtension ^
+  -disableLink:ContentExtension ^
+  -disableLink:CertificateExtension ^
+  -verbose
+
+endlocal

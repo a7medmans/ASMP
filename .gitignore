@@ -1,0 +1,35 @@
+# .NET
+bin/
+obj/
+*.user
+*.suo
+*.db
+*.db-shm
+*.db-wal
+logs/
+restore.log
+
+# Node.js
+node_modules/
+.next/
+out/
+build/
+dist/
+.turbo/
+*.log
+npm-install.log
+
+# IDE
+.vs/
+.idea/
+.vscode/
+
+# Environment
+.env*.local
+!.env.example
+deploy/monsterasp/appsettings.Production.json
+publish/
+
+# OS
+.DS_Store
+Thumbs.db

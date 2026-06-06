@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/ASMP.Api/ASMP.Api.csproj" />
+    <Project Path="src/ASMP.Application/ASMP.Application.csproj" />
+    <Project Path="src/ASMP.Domain/ASMP.Domain.csproj" />
+    <Project Path="src/ASMP.Infrastructure/ASMP.Infrastructure.csproj" />
+  </Folder>
+</Solution>
