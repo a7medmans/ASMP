@@ -1,6 +1,7 @@
 # .NET
 bin/
 obj/
+backend/publish-run/
 *.user
 *.suo
 *.db
